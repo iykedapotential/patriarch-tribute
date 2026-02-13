@@ -1,0 +1,104 @@
+═══════════════════════════════════════════════════════════════
+  MEMORIAL TRIBUTE WEBSITE - QUICK START GUIDE
+═══════════════════════════════════════════════════════════════
+
+Your website is ready! Follow these 3 simple steps:
+
+───────────────────────────────────────────────────────────────
+STEP 1: CREATE GITHUB REPOSITORY
+───────────────────────────────────────────────────────────────
+
+1. Go to: https://github.com/new
+2. Repository name: patriarch-tribute
+3. Make it Public
+4. Don't add README
+5. Click "Create repository"
+
+───────────────────────────────────────────────────────────────
+STEP 2: RUN THESE COMMANDS IN YOUR TERMINAL
+───────────────────────────────────────────────────────────────
+
+Open Terminal and copy-paste these commands ONE BY ONE:
+
+cd /Users/ikediezeonyeforo/patriarch-tribute-website
+
+git init
+
+git add .
+
+git commit -m "Initial commit: Memorial tribute website"
+
+git remote add origin https://github.com/YOUR_USERNAME/patriarch-tribute.git
+
+git branch -M main
+
+git push -u origin main
+
+⚠️  IMPORTANT: Replace YOUR_USERNAME with your actual GitHub username!
+
+───────────────────────────────────────────────────────────────
+STEP 3: ENABLE GITHUB PAGES
+───────────────────────────────────────────────────────────────
+
+1. Go to your repository on GitHub
+2. Click "Settings" tab
+3. Click "Pages" in left sidebar
+4. Under "Branch" select "main" and "/ (root)"
+5. Click "Save"
+
+Wait 2-5 minutes, then visit:
+https://YOUR_USERNAME.github.io/patriarch-tribute/
+
+───────────────────────────────────────────────────────────────
+✓ PREVIEW LOCALLY (OPTIONAL)
+───────────────────────────────────────────────────────────────
+
+To preview before deploying, open the index.html file in your browser:
+
+1. Navigate to: /Users/ikediezeonyeforo/patriarch-tribute-website
+2. Double-click "index.html"
+
+Or use Python's built-in server:
+
+cd /Users/ikediezeonyeforo/patriarch-tribute-website
+python3 -m http.server 8000
+
+Then visit: http://localhost:8000
+
+───────────────────────────────────────────────────────────────
+📁 PROJECT FILES
+───────────────────────────────────────────────────────────────
+
+patriarch-tribute-website/
+├── index.html          ← Main website file
+├── css/
+│   └── styles.css     ← All styling
+├── images/
+│   └── patriarch.png  ← Profile photo
+├── README.md          ← Full documentation
+├── DEPLOY.md          ← Detailed deployment guide
+└── QUICKSTART.txt     ← This file
+
+───────────────────────────────────────────────────────────────
+🎨 CUSTOMIZATION
+───────────────────────────────────────────────────────────────
+
+Edit index.html to add content to these sections:
+• Officiating Ministers
+• Order of Service
+• Biography
+• Tributes
+• Condolences
+• Photo Gallery
+
+Edit css/styles.css to change colors and styling.
+
+───────────────────────────────────────────────────────────────
+🆘 NEED HELP?
+───────────────────────────────────────────────────────────────
+
+See DEPLOY.md for troubleshooting and detailed instructions.
+
+═══════════════════════════════════════════════════════════════
+May this serve as a lasting digital memorial. 🕊️
+═══════════════════════════════════════════════════════════════

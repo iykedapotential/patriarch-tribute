@@ -1,0 +1,418 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #fff;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Styles */
+.header {
+    background: linear-gradient(135deg, #f8f8f8 0%, #ffffff 100%);
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    border-bottom: 3px solid #8B0000;
+}
+
+.header-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.main-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #333;
+    letter-spacing: 2px;
+    margin-bottom: -10px;
+}
+
+.patriarch-title {
+    font-size: 5rem;
+    font-weight: 900;
+    color: #B22222;
+    letter-spacing: 4px;
+    text-transform: capitalize;
+    font-style: italic;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation Styles */
+.navigation {
+    text-align: right;
+}
+
+.nav-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #8B0000;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.nav-menu {
+    list-style: none;
+}
+
+.nav-menu li {
+    margin: 8px 0;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.nav-menu a::after {
+    content: ' •';
+    color: #B22222;
+}
+
+.nav-menu a:hover {
+    color: #B22222;
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    background: linear-gradient(135deg, #8B0000 0%, #5a0000 100%);
+    padding: 60px 20px 80px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(218, 165, 32, 0.2) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(218, 165, 32, 0.2) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+/* Profile Container */
+.profile-container {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+.profile-image {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid #DAA520;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    background: #fff;
+}
+
+/* Badge */
+.badge {
+    position: absolute;
+    bottom: 20px;
+    right: -20px;
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #DAA520 0%, #B8860B 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    border: 5px solid #fff;
+}
+
+.badge-inner {
+    text-align: center;
+    background: #5a0000;
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+
+.badge-text-top {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #DAA520;
+    letter-spacing: 2px;
+}
+
+.badge-year {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: #DAA520;
+    line-height: 1;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.badge-years {
+    font-size: 0.7rem;
+    color: #fff;
+    font-weight: 500;
+}
+
+/* Name Card */
+.name-card {
+    background: linear-gradient(135deg, #8B0000 0%, #5a0000 50%, #8B0000 100%);
+    border-radius: 30px;
+    padding: 40px 60px;
+    margin: 0 auto 40px;
+    max-width: 700px;
+    position: relative;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    border: 3px solid #DAA520;
+}
+
+.name-card::before,
+.name-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100px;
+    background: linear-gradient(90deg, rgba(218, 165, 32, 0.3) 0%, transparent 100%);
+}
+
+.name-card::before {
+    left: 0;
+    border-radius: 30px 0 0 30px;
+}
+
+.name-card::after {
+    right: 0;
+    border-radius: 0 30px 30px 0;
+    background: linear-gradient(270deg, rgba(218, 165, 32, 0.3) 0%, transparent 100%);
+}
+
+.name-card-inner {
+    position: relative;
+    z-index: 1;
+}
+
+.title-prefix {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #fff;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.first-name,
+.middle-name,
+.last-name {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #DAA520;
+    letter-spacing: 3px;
+    line-height: 1.1;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+}
+
+.middle-name {
+    font-size: 3rem;
+}
+
+.last-name {
+    margin-bottom: 15px;
+}
+
+.native-name {
+    font-size: 1.5rem;
+    color: #fff;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+/* Event Details */
+.event-details {
+    color: #fff;
+    position: relative;
+    z-index: 1;
+}
+
+.event-date {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.event-venue {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.event-location {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+}
+
+/* Content Sections */
+.content-section {
+    padding: 60px 40px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.content-section:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #8B0000;
+    margin-bottom: 30px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, #DAA520, transparent);
+}
+
+.section-content {
+    max-width: 900px;
+    margin: 0 auto;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+/* Footer */
+.footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 0.9rem;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .navigation {
+        text-align: center;
+        margin-top: 30px;
+    }
+    
+    .patriarch-title {
+        font-size: 3.5rem;
+    }
+    
+    .profile-image {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .badge {
+        width: 100px;
+        height: 100px;
+        right: -10px;
+    }
+    
+    .badge-inner {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .badge-year {
+        font-size: 2rem;
+    }
+    
+    .name-card {
+        padding: 30px 20px;
+    }
+    
+    .first-name,
+    .middle-name,
+    .last-name {
+        font-size: 2.5rem;
+    }
+    
+    .middle-name {
+        font-size: 2.2rem;
+    }
+    
+    .content-section {
+        padding: 40px 20px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .patriarch-title {
+        font-size: 2.5rem;
+    }
+    
+    .profile-image {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .first-name,
+    .middle-name,
+    .last-name {
+        font-size: 2rem;
+    }
+    
+    .middle-name {
+        font-size: 1.8rem;
+    }
+    
+    .event-date {
+        font-size: 1.2rem;
+    }
+}
